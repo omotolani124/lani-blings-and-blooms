@@ -2,7 +2,7 @@
 
 import Image from 'next/image'
 import { motion } from 'motion/react'
-import { Instagram } from 'lucide-react'
+import { InstagramIcon } from '@/components/site/instagram-icon'
 import { SectionHeading } from '@/components/site/section-heading'
 
 const images = [
@@ -44,7 +44,7 @@ export function InstagramGallery() {
               className="object-cover transition-transform duration-700 group-hover:scale-110"
             />
             <div className="absolute inset-0 flex items-center justify-center bg-black/50 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-              <Instagram className="size-7 text-white" />
+              <InstagramIcon className="size-7 text-white" />
             </div>
           </motion.a>
         ))}

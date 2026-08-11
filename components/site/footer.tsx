@@ -2,7 +2,8 @@
 
 import { useState } from 'react'
 import Link from 'next/link'
-import { Instagram, Send } from 'lucide-react'
+import { Send } from 'lucide-react'
+import { InstagramIcon } from '@/components/site/instagram-icon'
 import { Logo } from '@/components/site/logo'
 
 function TikTokIcon({ className }: { className?: string }) {
@@ -15,7 +16,7 @@ function TikTokIcon({ className }: { className?: string }) {
 
 const socials = [
   { label: 'TikTok', href: 'https://tiktok.com', Icon: TikTokIcon },
-  { label: 'Instagram', href: 'https://instagram.com', Icon: Instagram },
+  { label: 'Instagram', href: 'https://instagram.com', Icon: InstagramIcon },
 ]
 
 export function Footer() {
